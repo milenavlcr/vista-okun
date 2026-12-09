@@ -5,18 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Òkun · Roupas e acessórios em Recife</title>
   <meta name="description" content="Òkun, roupas e acessórios com alma praiana. Loja na Boa Vista, Recife, com envio para todo o Brasil e pedidos pelo WhatsApp.">
-  <meta name="theme-color" content="#ece3d3">
+  <meta name="theme-color" content="#f7f2e8">
   <!-- Prévia: fica fora das buscas até a aprovação da loja -->
   <meta name="robots" content="noindex, nofollow">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200..500;1,9..144,200..500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=4">
+  <link rel="stylesheet" href="css/site.css?v=5">
 </head>
 
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Elementos gráficos da marca: estrela de brilho (das campanhas), sombrinha de frevo, traço à mão -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="estrela" viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></symbol>
+    <symbol id="sombrinha" viewBox="0 0 100 100">
+      <path d="M50 50 L50 2 A48 48 0 0 1 84 16 Z" fill="#c8362b"/>
+      <path d="M50 50 L84 16 A48 48 0 0 1 98 50 Z" fill="#f2b830"/>
+      <path d="M50 50 L98 50 A48 48 0 0 1 84 84 Z" fill="#2f6b3e"/>
+      <path d="M50 50 L84 84 A48 48 0 0 1 50 98 Z" fill="#1f5f8b"/>
+      <path d="M50 50 L50 98 A48 48 0 0 1 16 84 Z" fill="#c8362b"/>
+      <path d="M50 50 L16 84 A48 48 0 0 1 2 50 Z" fill="#f2b830"/>
+      <path d="M50 50 L2 50 A48 48 0 0 1 16 16 Z" fill="#2f6b3e"/>
+      <path d="M50 50 L16 16 A48 48 0 0 1 50 2 Z" fill="#1f5f8b"/>
+      <circle cx="50" cy="50" r="5" fill="#f7f2e8"/>
+    </symbol>
+  </svg>
 
   <!-- ============ TOPO ============ -->
   <header class="bar" id="topo">
@@ -54,13 +70,21 @@
       <div class="hero-copy">
         <h1 class="hero-title" id="hero-title">
           <span class="ln"><span>Renovar-se</span></span>
-          <span class="ln"><span><em>como a maré.</em></span></span>
+          <span class="ln"><span><em>como a <span class="mare">maré<svg class="oval" viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true"><path d="M30 18 C 80 2, 190 4, 208 34 C 224 64, 150 86, 92 84 C 30 82, 4 62, 12 38 C 18 22, 44 12, 70 10"/></svg></span>.</em></span></span>
         </h1>
         <div class="hero-cta" data-reveal>
           <svg class="wave" viewBox="0 0 240 24" aria-hidden="true"><path d="M2 12 C 22 2, 38 2, 58 12 S 98 22, 118 12 S 158 2, 178 12 S 218 22, 238 12"/></svg>
           <a class="link" href="#colecoes">Ver as coleções <span aria-hidden="true">↓</span></a>
         </div>
         <p class="hero-foot" data-reveal>Enviamos para todo o Brasil</p>
+      </div>
+
+      <svg class="star star-hero-a" aria-hidden="true"><use href="#estrela"/></svg>
+      <svg class="star star-hero-b" aria-hidden="true"><use href="#estrela"/></svg>
+
+      <div class="badge" aria-hidden="true">
+        <svg class="badge-ring" viewBox="0 0 200 200"><defs><path id="anel" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs><text><textPath href="#anel">FEITO EM RECIFE · PERNAMBUCO · </textPath></text></svg>
+        <svg class="badge-frevo"><use href="#sombrinha"/></svg>
       </div>
 
       <p class="hero-sig" aria-hidden="true"><b>Ø</b>K<u>U</u>N</p>
@@ -93,6 +117,7 @@
           <h3 class="ed-title" id="duna-t">Duna</h3>
           <p class="ed-line">Trazendo estilos e encantos.</p>
         </div>
+        <div class="cobogo" aria-hidden="true"></div>
         <figure class="ed-b ph tone-linho" data-foto="colecao-duna-detalhe" data-reveal-img>
           <figcaption class="ph-note">Detalhe · textura do tecido</figcaption>
         </figure>
@@ -105,7 +130,7 @@
         </figure>
         <div class="ed-text" data-reveal>
           <p class="ed-n"><span>02</span> / 03</p>
-          <h3 class="ed-title" id="alma-t">Alma <em>praiana</em></h3>
+          <h3 class="ed-title" id="alma-t">Alma <em>praiana</em><svg class="star star-inline" aria-hidden="true"><use href="#estrela"/></svg></h3>
         </div>
       </article>
 
@@ -113,16 +138,16 @@
       <article class="ed ed-verm" aria-labelledby="verm-t">
         <div class="ed-text" data-reveal>
           <p class="ed-n"><span>03</span> / 03</p>
-          <h3 class="ed-title" id="verm-t">Vermelho <em>e suas possibilidades</em></h3>
+          <h3 class="ed-title" id="verm-t">Vermelho <em>e suas possibilidades</em><svg class="star star-inline" aria-hidden="true"><use href="#estrela"/></svg></h3>
           <p class="ed-line">Cada look pensado para a sua produção.</p>
         </div>
-        <figure class="ed-a ph tone-queimado" data-foto="vermelho" data-reveal-img>
+        <figure class="ed-a ph tone-vinho" data-foto="vermelho" data-reveal-img>
           <figcaption class="ph-note">Vermelho · look completo, parede clara</figcaption>
         </figure>
         <figure class="ed-b ph tone-terra" data-foto="vermelho-2" data-reveal-img>
           <figcaption class="ph-note">Vermelho · em movimento</figcaption>
         </figure>
-        <figure class="ed-c ph tone-queimado-claro" data-foto="vermelho-3" data-reveal-img>
+        <figure class="ed-c ph tone-amarelo" data-foto="vermelho-3" data-reveal-img>
           <figcaption class="ph-note">Vermelho · detalhe do caimento</figcaption>
         </figure>
       </article>
@@ -131,7 +156,7 @@
     <!-- ============ PEÇAS ============ -->
     <section class="shop" id="pecas" aria-labelledby="shop-title">
       <header class="shop-head" data-reveal>
-        <h2 id="shop-title" class="shop-title">Peças</h2>
+        <h2 id="shop-title" class="shop-title">Peças<svg class="star star-inline" aria-hidden="true"><use href="#estrela"/></svg></h2>
         <p class="shop-note">Escolha a categoria e fale com a gente para ver cores, tamanhos e o que tem na loja.</p>
       </header>
 
@@ -143,13 +168,13 @@
           <figure class="cat-img ph tone-terra" data-foto="cat-kimonos"><figcaption class="ph-note">Kimono · vento no tecido</figcaption></figure>
           <span class="cat-meta"><span class="cat-n">02</span><span class="cat-name">Kimonos</span><span class="cat-go">Pedir <span aria-hidden="true">↗</span></span></span></a></li>
         <li class="cat cat-3" data-reveal><a data-wa data-wa-text="Oi! Vim pelo site e quero ver as cangas." href="https://wa.me/message/UIL6KLCARMKXF1" target="_blank" rel="noopener">
-          <figure class="cat-img ph tone-areia" data-foto="cat-cangas"><figcaption class="ph-note">Canga · estampa estendida</figcaption></figure>
+          <figure class="cat-img ph tone-amarelo" data-foto="cat-cangas"><figcaption class="ph-note">Canga · estampa estendida</figcaption></figure>
           <span class="cat-meta"><span class="cat-n">03</span><span class="cat-name">Cangas</span><span class="cat-go">Pedir <span aria-hidden="true">↗</span></span></span></a></li>
         <li class="cat cat-4" data-reveal><a data-wa data-wa-text="Oi! Vim pelo site e quero ver as t-shirts." href="https://wa.me/message/UIL6KLCARMKXF1" target="_blank" rel="noopener">
-          <figure class="cat-img ph tone-linho" data-foto="cat-tshirts"><figcaption class="ph-note">T-shirt · Recifense e Olindense</figcaption></figure>
+          <figure class="cat-img ph tone-vermelho" data-foto="cat-tshirts"><figcaption class="ph-note">T-shirt · Recifense e Olindense</figcaption></figure>
           <span class="cat-meta"><span class="cat-n">04</span><span class="cat-name">T-shirts</span><span class="cat-go">Pedir <span aria-hidden="true">↗</span></span></span></a></li>
         <li class="cat cat-5" data-reveal><a data-wa data-wa-text="Oi! Vim pelo site e quero ver os bonés." href="https://wa.me/message/UIL6KLCARMKXF1" target="_blank" rel="noopener">
-          <figure class="cat-img ph tone-oliva" data-foto="cat-bones"><figcaption class="ph-note">Boné · retrato de perfil</figcaption></figure>
+          <figure class="cat-img ph tone-verde" data-foto="cat-bones"><figcaption class="ph-note">Boné · retrato de perfil</figcaption></figure>
           <span class="cat-meta"><span class="cat-n">05</span><span class="cat-name">Bonés</span><span class="cat-go">Pedir <span aria-hidden="true">↗</span></span></span></a></li>
         <li class="cat cat-6" data-reveal><a data-wa data-wa-text="Oi! Vim pelo site e quero ver os conjuntos." href="https://wa.me/message/UIL6KLCARMKXF1" target="_blank" rel="noopener">
           <figure class="cat-img ph tone-queimado" data-foto="cat-conjuntos"><figcaption class="ph-note">Conjunto · drapeado</figcaption></figure>
@@ -163,7 +188,7 @@
 
     <!-- ============ LOJA ============ -->
     <section class="store" id="loja" aria-labelledby="store-title">
-      <figure class="store-img ph tone-linho" data-foto="loja" data-reveal-img>
+      <figure class="store-img ph tone-verde" data-foto="loja" data-reveal-img>
         <figcaption class="ph-note">A loja · arara, luz de vitrine</figcaption>
       </figure>
       <div class="store-card" data-reveal>
@@ -207,6 +232,6 @@
     </div>
   </div>
 
-  <script src="js/site.js?v=4"></script>
+  <script src="js/site.js?v=5"></script>
 </body>
 </html>
