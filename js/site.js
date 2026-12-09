@@ -30,7 +30,15 @@ $$('[data-wa]').forEach(a => { a.href = waHref(a.dataset.waText || 'Oi! Vim pelo
 
 /* ---------- Topo e menu ---------- */
 const bar = $('.bar'), nav = $('#nav'), menu = $('.menu');
-const onScroll = () => bar.classList.toggle('solid', scrollY > 60);
+// Topo: fica sólido depois da abertura; some ao descer e volta ao subir
+let lastY = scrollY;
+const onScroll = () => {
+  const y = scrollY;
+  bar.classList.toggle('solid', y > 60);
+  if (y > 400 && y > lastY + 4 && !nav.classList.contains('open')) bar.classList.add('away');
+  if (y < lastY - 4 || y <= 400) bar.classList.remove('away');
+  lastY = y;
+};
 onScroll(); addEventListener('scroll', onScroll, { passive: true });
 
 function setMenu(open) {
@@ -52,7 +60,7 @@ const io = new IntersectionObserver(entries => entries.forEach(e => {
 const watch = root => $$('[data-reveal], [data-reveal-img], .wave', root).forEach(el => io.observe(el));
 watch(document);
 requestAnimationFrame(() => setTimeout(() => {
-  $('.hero-title').classList.add('in'); $('.hero-img').classList.add('in');
+  $('.hero-title').classList.add('in'); $('.hero-img').classList.add('in'); $('.hero-sig').classList.add('in');
 }, 60));
 
 /* ---------- Fotos: troca os espaços neutros pelas fotos quando existirem em img/ ---------- */
