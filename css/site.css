@@ -117,15 +117,15 @@ em { font-style: italic; }
 .btn-block { width: 100%; justify-content: center; }
 
 /* ---------- Abertura · campanha ---------- */
-.hero { position: relative; height: 100svh; min-height: 620px; color: var(--linho); overflow: hidden; }
+.hero { position: relative; min-height: 100svh; color: var(--linho); overflow: hidden; display: grid; grid-template-rows: 1fr auto; padding-top: 150px; }
 .hero-img { position: absolute; inset: 0; }
 .hero-img .ph-note { left: auto; right: var(--pad); bottom: auto; top: 128px; max-width: 30ch; text-align: right; color: rgba(246, 241, 232, .7); }
 .hero-shade { display: none; }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, rgba(20, 16, 13, .35), rgba(20, 16, 13, 0) 26%, rgba(20, 16, 13, 0) 55%, rgba(20, 16, 13, .4)); }
 .hero-top { position: absolute; z-index: 2; top: 96px; left: var(--pad); right: var(--pad); display: flex; justify-content: space-between; font-size: 10.5px; color: rgba(246, 241, 232, .82); }
 .hero-top .coords { display: none; }
-.hero-copy { position: absolute; z-index: 2; left: var(--pad); top: 38%; display: grid; gap: 26px; justify-items: start; }
-.hero-title { font-family: var(--display); font-weight: 200; font-size: clamp(54px, 8.4vw, 150px); line-height: .9; letter-spacing: -.025em; font-variation-settings: "opsz" 144; }
+.hero-copy { position: relative; z-index: 2; grid-row: 1; align-self: end; padding: 0 var(--pad) clamp(20px, 3vh, 36px); display: grid; gap: 26px; justify-items: start; }
+.hero-title { font-family: var(--display); font-weight: 200; font-size: clamp(54px, min(8.4vw, 13svh), 150px); line-height: .9; letter-spacing: -.025em; font-variation-settings: "opsz" 144; }
 .hero-title em { font-weight: 300; }
 .ln { display: block; overflow: hidden; padding-bottom: .1em; margin-bottom: -.1em; }
 .ln > span { display: block; }
@@ -133,11 +133,11 @@ em { font-style: italic; }
 .wave { width: 120px; height: 16px; overflow: visible; }
 .wave path { fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linecap: round; stroke-dasharray: 260; stroke-dashoffset: 0; }
 .hero-sig {
-  position: absolute; z-index: 2; left: 50%; bottom: -.16em; transform: translateX(-50%);
-  font-size: clamp(110px, 21vw, 380px); letter-spacing: .2em; margin-right: -.2em; white-space: nowrap;
+  position: relative; z-index: 2; grid-row: 2; justify-self: center;
+  font-size: clamp(96px, min(21vw, 30svh), 380px); letter-spacing: .2em; margin: 0 -.2em -.16em 0; white-space: nowrap;
   color: rgba(246, 241, 232, .94);
 }
-.hero-foot { position: absolute; z-index: 3; left: var(--pad); right: var(--pad); top: calc(100% - clamp(110px, 21vw, 380px) * .95 - 34px); display: flex; justify-content: flex-end; font-size: 10px; color: rgba(246, 241, 232, .8); }
+.hero-foot { font-size: 10px; color: rgba(246, 241, 232, .72); }
 
 /* ---------- O nome ---------- */
 .name { position: relative; padding: clamp(120px, 16vw, 230px) var(--pad); display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 40px; }
@@ -275,8 +275,8 @@ em { font-style: italic; }
 .js .ln > span { transform: translateY(108%); transition: transform 1.3s var(--slow); }
 .js .hero-title.in .ln > span { transform: none; }
 .js .hero-title.in .ln:nth-child(2) > span { transition-delay: .14s; }
-.js .hero-sig { opacity: 0; transform: translate(-50%, 12%); transition: opacity 1.6s var(--ease) .4s, transform 1.8s var(--slow) .4s; }
-.js .hero-sig.in { opacity: 1; transform: translate(-50%, 0); }
+.js .hero-sig { opacity: 0; transform: translateY(12%); transition: opacity 1.6s var(--ease) .4s, transform 1.8s var(--slow) .4s; }
+.js .hero-sig.in { opacity: 1; transform: none; }
 .js .wave path { stroke-dashoffset: 260; transition: stroke-dashoffset 2.2s var(--slow) .6s; }
 .js .wave.in path { stroke-dashoffset: 0; }
 
@@ -284,7 +284,7 @@ em { font-style: italic; }
   html { scroll-behavior: auto; }
   .js [data-reveal], .js [data-reveal-img], .js .hero-img, .js .ln > span, .js .wave path, .js .hero-sig { opacity: 1; clip-path: none; stroke-dashoffset: 0; transition: none; }
   .js [data-reveal], .js .hero-img, .js .ln > span { transform: none; }
-  .js .hero-sig { transform: translateX(-50%); }
+  .js .hero-sig { transform: none; }
   .bar, .card-img img, .cat a .cat-img, .cat-go, .link, .btn::before, .bar-cta::before { transition: none; }
 }
 
@@ -320,10 +320,10 @@ em { font-style: italic; }
   .nav.open a:nth-child(4) span { transition-delay: .18s; }
   .bar.menu-open { color: var(--tinta); background: transparent; backdrop-filter: none; transform: none; }
 
-  .hero-copy { top: auto; bottom: calc(21vw * 1.25 + 96px); }
   .hero-title { font-size: clamp(54px, 14.5vw, 96px); }
   .hero-sig { font-size: 25vw; letter-spacing: .14em; margin-right: -.14em; }
-  .hero-foot { top: auto; bottom: calc(25vw * .82 + 22px); }
+  .hero { padding-top: 130px; }
+
   .hero-img .ph-note { top: 140px; max-width: 24ch; }
 
   .name { grid-template-columns: 1fr; gap: 28px; padding-top: 100px; padding-bottom: 110px; }
