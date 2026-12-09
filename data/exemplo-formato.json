@@ -1,0 +1,13 @@
+{
+  "_leia": "Formato que o site espera em produtos.json. Este arquivo NÃO é carregado pelo site; os dados abaixo são só um exemplo de estrutura, não são produtos da loja.",
+  "produtos": [
+    {
+      "nome": "Nome do produto",
+      "preco": 0,
+      "imagens": ["https://url-da-foto-na-nuvemshop.jpg"],
+      "variantes": [
+        { "cor": "Cor", "tamanho": "P", "estoque": 0 }
+      ]
+    }
+  ]
+}
