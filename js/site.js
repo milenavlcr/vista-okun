@@ -13,7 +13,17 @@ const CONFIG = {
   produtos: 'data/produtos.json',
   // Fotos originais da loja: ao receber, salve em img/ e liste aqui (nome do espaço: arquivo).
   // Ex.: 'campanha-principal': 'campanha-principal.jpg'
-  fotos: {}
+  fotos: {
+    // Enquanto as fotos de campanha não chegam, os espaços usam fotos reais das peças na Nuvemshop.
+    'campanha-principal': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/thi_0969-44e05c038a3168e08c17745575449914-1024-1024.jpg', // Canga feita de sal
+    'colecao-duna': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/da7a9b1b-82fc-40e7-bcde-35e0f512beb8-f4606137e782885c0917901069965146-1024-1024.jpg', // Calça Brisa
+    'colecao-duna-detalhe': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-15-01-19-1-08ae2903634464730517907049234290-1024-1024.jpg', // Bonés impermeáveis
+    'alma-praiana': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-13-05-49-338362e445541e8a9c17906982022431-1024-1024.jpg', // Canga Peixe
+    'vermelho': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/6228ed0c-7d16-4010-8403-907d1cf64f02-45b93668b1e6e418e317908841390650-1024-1024.jpg', // Short
+    'vermelho-2': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-13-25-27-a5990e512162ab6d4517906992151838-1024-1024.jpg', // Short em brim
+    'vermelho-3': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-11-37-00-30756ba2e6f50bd15617906931181142-1024-1024.jpg', // T-shirt Recifense
+    'loja': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/019f4704-8979-47a0-b891-ecafdb4a206f-90f67c3c5b6f44ff2017906929957053-1024-1024.jpg', // Short em brim listrado
+  }
 };
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -71,8 +81,12 @@ $$('[data-foto]').forEach(fig => {
   img.alt = '';
   img.decoding = 'async';
   img.loading = fig.classList.contains('hero-img') ? 'eager' : 'lazy';
-  img.onload = () => { fig.querySelector('.ph-note')?.remove(); fig.prepend(img); };
-  img.src = `img/${arquivo}`;
+  // A foto entra na página já (imagem lazy fora da página nunca carrega) e só aparece quando chega
+  img.style.opacity = '0';
+  img.onload = () => { fig.querySelector('.ph-note')?.remove(); img.style.opacity = ''; };
+  img.onerror = () => img.remove();
+  fig.prepend(img);
+  img.src = /^https?:/.test(arquivo) ? arquivo : `img/${arquivo}`;
 });
 
 /* ---------- Vitrine e sacola (catálogo da Nuvemshop, venda pelo WhatsApp) ---------- */
@@ -151,7 +165,8 @@ function renderVitrine(lista) {
       else if (!pronto) msg.textContent = temTam && !sel.tam ? 'Escolha o tamanho' : (temCor && !sel.cor ? 'Escolha a cor' : '');
       else msg.textContent = '';
       card.classList.toggle('is-out', total === 0);
-      $('.card-add', card).disabled = !pronto || total === 0;
+      $('.card-add', card).disabled = total === 0;
+      card.dataset.pronto = pronto ? '1' : '';
       const texto = consultar
         ? `Oi! Vim pelo site da Òkun e quero ver os modelos disponíveis de: ${p.nome}.`
         : `Oi! Vim pelo site da Òkun e quero: ${p.nome}${opcao() ? ` (${opcao()})` : ''} · ${brl((v && v.preco) || p.preco)}. Tem disponível?`;
@@ -164,6 +179,14 @@ function renderVitrine(lista) {
       refresh();
     });
     $('.card-add', card).addEventListener('click', () => {
+      if (!card.dataset.pronto) {
+        // Falta escolher: avisa o que falta e destaca as opções, em vez de deixar o botão apagado
+        const msg = $('.card-msg', card);
+        msg.textContent = temCor && !sel.cor ? 'Escolha a cor para pôr na sacola' : 'Escolha o tamanho para pôr na sacola';
+        const grupo = $(temCor && !sel.cor ? '[aria-label="Cor"]' : '[aria-label="Tamanho"]', card);
+        grupo?.classList.remove('chamar'); void grupo?.offsetWidth; grupo?.classList.add('chamar');
+        return;
+      }
       const v = consultar ? null : escolhido();
       bag.push({ nome: p.nome, opcao: consultar ? 'ver modelos' : opcao(), preco: (v && v.preco) || p.preco });
       $('.card-msg', card).textContent = 'Na sacola';
