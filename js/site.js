@@ -96,6 +96,33 @@ const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 // Foto menor (640px, webp) para a vitrine; se não existir, usa a original
 const foto = u => (u || '').replace(/-1024-1024\.(jpe?g|png)$/i, '-640-0.webp');
 const SEM_OPCAO = /consultar modelos/i;
+// Cores da loja → tom da bolinha. Cor com "com"/"e" vira bolinha dividida; estampa ganha listra.
+const TONS = {
+  'off': '#efe7d6', 'branco': '#fbfaf6', 'preto': '#1f1b18', 'marrom': '#6b4430', 'laranja': '#e2672b',
+  'terracota': '#b5532f', 'telha': '#b4502f', 'bordo': '#6d1f2b', 'azul': '#2a5f96', 'azul marinho': '#1f2c4c',
+  'azul bebê': '#bcd6ea', 'azul matinho': '#2f6f73', 'verde': '#3f7a45', 'verde musgo': '#5b6a37', 'verde escuro': '#2b3e2a',
+  'verde pistache': '#b9cc8c', 'verde limão': '#c6dc4c', 'amarelo': '#f2b830', 'amarelo mostarda': '#d0a02a',
+  'amarelo manteiga': '#f1dc93', 'amarelo claro': '#f4e7a3'
+};
+const tomDe = nome => {
+  const n = nome.toLowerCase().trim();
+  if (TONS[n]) return TONS[n];
+  const k = Object.keys(TONS).sort((a, b) => b.length - a.length).find(t => n.startsWith(t));
+  return k ? TONS[k] : null;
+};
+function bolinha(cor) {
+  const n = cor.toLowerCase();
+  if (n.startsWith('estampa')) {
+    const base = /solar/.test(n) ? '#e9a23b' : /listrad/.test(n) ? '#c98f4a' : (tomDe(n.replace('estampa', '').trim()) || '#7d9a4c');
+    return `repeating-linear-gradient(135deg, ${base} 0 4px, #f7f2e8 4px 7px)`;
+  }
+  const partes = n.split(/\s+com\s+|\s+e\s+/).map(tomDe).filter(Boolean);
+  if (partes.length > 1) {
+    const passo = 100 / partes.length;
+    return `conic-gradient(${partes.map((t, i) => `${t} ${i * passo}% ${(i + 1) * passo}%`).join(', ')})`;
+  }
+  return partes[0] || tomDe(n) || '#c9bba6';
+}
 
 fetch(CONFIG.produtos, { cache: 'no-store' })
   .then(r => r.ok ? r.json() : [])
@@ -126,8 +153,14 @@ function renderVitrine(lista) {
       <p class="card-cat">${esc((p.categorias || [])[0] || '')}</p>
       <h3 class="card-name">${esc(p.nome)}</h3>
       <p class="card-price">${brl(p.preco)}</p>
-      ${cores.length > 1 || (cores.length === 1 && tamanhos.length) ? `<div class="opts" role="group" aria-label="Cor">${cores.map(c => `<button class="opt" type="button" data-cor="${esc(c)}" aria-pressed="false">${esc(c)}</button>`).join('')}</div>` : ''}
-      ${tamanhos.length ? `<div class="opts" role="group" aria-label="Tamanho">${tamanhos.map(t => `<button class="opt" type="button" data-tam="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>` : ''}
+      ${cores.length > 1 || (cores.length === 1 && tamanhos.length) ? `<div class="pick">
+        <p class="pick-label">Cor <span class="pick-val" data-val="cor"></span></p>
+        <div class="opts sw" role="group" aria-label="Cor">${cores.map(c => `<button class="opt swatch" type="button" data-cor="${esc(c)}" aria-pressed="false" title="${esc(c)}" aria-label="${esc(c)}" style="--tom:${bolinha(c)}"></button>`).join('')}</div>
+      </div>` : ''}
+      ${tamanhos.length ? `<div class="pick">
+        <p class="pick-label">Tamanho</p>
+        <div class="opts sz" role="group" aria-label="Tamanho">${tamanhos.map(t => `<button class="opt size" type="button" data-tam="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>
+      </div>` : ''}
       <p class="card-msg" aria-live="polite"></p>
       <div class="card-actions">
         <a class="card-wa" href="#" target="_blank" rel="noopener">Pedir no WhatsApp <span aria-hidden="true">↗</span></a>
@@ -144,6 +177,7 @@ function renderVitrine(lista) {
     const sel = { cor: null, tam: null };
     const temCor = !!$('[data-cor]', card), temTam = !!$('[data-tam]', card);
     if (!temCor) sel.cor = vs.find(v => v.cor)?.cor || null; // cor única
+    if (temCor && $$('[data-cor]', card).length === 1) sel.cor = $('[data-cor]', card).dataset.cor;
     const casa = v => (!sel.cor || v.cor === sel.cor) && (!sel.tam || v.tamanho === sel.tam);
     const estoque = (cor, tam) => vs.filter(v => (!cor || v.cor === cor) && (!tam || v.tamanho === tam)).reduce((s, v) => s + (v.estoque || 0), 0);
     const escolhido = () => vs.find(v => casa(v) && (v.estoque || 0) > 0);
@@ -162,8 +196,9 @@ function renderVitrine(lista) {
       if (total === 0) msg.textContent = 'Esgotado no momento';
       else if (consultar) msg.textContent = 'Modelos combinados na conversa';
       else if (v && v.estoque === 1) msg.textContent = 'Última peça nessa opção';
-      else if (!pronto) msg.textContent = temTam && !sel.tam ? 'Escolha o tamanho' : (temCor && !sel.cor ? 'Escolha a cor' : '');
       else msg.textContent = '';
+      const val = $('[data-val="cor"]', card);
+      if (val) val.textContent = sel.cor || '';
       card.classList.toggle('is-out', total === 0);
       $('.card-add', card).disabled = total === 0;
       card.dataset.pronto = pronto ? '1' : '';

@@ -114,6 +114,13 @@ def produto(handle: str):
                     item["cor"] = val
                 else:
                     item["tamanho"] = val
+            # A loja às vezes junta cor e tamanho num campo só ("Off G"): separa os dois
+            if item.get("cor") and not item.get("tamanho"):
+                m = re.match(r"^(.*\S)\s+(PP|P|M|G|GG|XG|\d{2})$", item["cor"])
+                if m:
+                    item["cor"], item["tamanho"] = m.group(1), m.group(2)
+            if item.get("cor"):  # "Verde Musgo" e "Verde musgo" viram a mesma cor
+                item["cor"] = item["cor"][:1].upper() + item["cor"][1:].lower()
             # estoque vazio na Nuvemshop = estoque infinito
             estoque = v.get("stock")
             item["estoque"] = 99 if estoque is None else max(int(estoque), 0)

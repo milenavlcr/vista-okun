@@ -9,27 +9,32 @@
   ],
   "variantes": [
    {
-    "cor": "Terracota com azul M",
+    "cor": "Terracota com azul",
+    "tamanho": "M",
     "estoque": 1,
     "preco": 100.0
    },
    {
-    "cor": "Azul matinho com azul bebê M",
+    "cor": "Azul matinho com azul bebê",
+    "tamanho": "M",
     "estoque": 1,
     "preco": 100.0
    },
    {
-    "cor": "Marrom G",
+    "cor": "Marrom",
+    "tamanho": "G",
     "estoque": 1,
     "preco": 100.0
    },
    {
-    "cor": "Azul com amarelo e branco M",
+    "cor": "Azul com amarelo e branco",
+    "tamanho": "M",
     "estoque": 1,
     "preco": 100.0
    },
    {
-    "cor": "Preto com marrom M",
+    "cor": "Preto com marrom",
+    "tamanho": "M",
     "estoque": 1,
     "preco": 100.0
    }
@@ -74,12 +79,14 @@
   ],
   "variantes": [
    {
-    "cor": "Off G",
+    "cor": "Off",
+    "tamanho": "G",
     "estoque": 1,
     "preco": 135.0
    },
    {
-    "cor": "Laranja G",
+    "cor": "Laranja",
+    "tamanho": "G",
     "estoque": 1,
     "preco": 135.0
    }
@@ -253,25 +260,25 @@
   ],
   "variantes": [
    {
-    "cor": "Verde Musgo",
+    "cor": "Verde musgo",
     "tamanho": "M",
     "estoque": 1,
     "preco": 95.0
    },
    {
-    "cor": "Verde Musgo",
+    "cor": "Verde musgo",
     "tamanho": "G",
     "estoque": 2,
     "preco": 95.0
    },
    {
-    "cor": "Amarelo Mostarda",
+    "cor": "Amarelo mostarda",
     "tamanho": "M",
     "estoque": 1,
     "preco": 95.0
    },
    {
-    "cor": "Amarelo Mostarda",
+    "cor": "Amarelo mostarda",
     "tamanho": "G",
     "estoque": 2,
     "preco": 95.0
@@ -1011,12 +1018,14 @@
   ],
   "variantes": [
    {
-    "cor": "Estampa verde M",
+    "cor": "Estampa verde",
+    "tamanho": "M",
     "estoque": 1,
     "preco": 70.0
    },
    {
-    "cor": "Estampa listrada M",
+    "cor": "Estampa listrada",
+    "tamanho": "M",
     "estoque": 1,
     "preco": 70.0
    }
