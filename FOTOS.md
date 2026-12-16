@@ -17,7 +17,7 @@ Cada espaço do site já tem nome. Quando as fotos chegarem, salve em `img/` e l
 | cat-cangas | quadrada | canga com a estampa estendida |
 | cat-tshirts | vertical 3:4 | t-shirts Recifense e Olindense |
 | cat-bones | vertical 4:5 | boné, retrato de perfil |
-| cat-conjuntos | horizontal 3:2 | conjunto drapeado |
+| cat-blusas | horizontal 3:2 | blusa de alças ou um ombro só |
 | loja | horizontal 3:2 | a loja da Boa Vista, arara e luz de vitrine |
 
 Luz natural, movimento, textura dos tecidos, cenários de Recife e do litoral. Nada de banco de imagens nem imagem gerada.
