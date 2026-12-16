@@ -242,7 +242,10 @@ function filtrar(cat) {
 function ligarCategorias(lista) {
   $$('.cat').forEach(li => {
     const a = $('a', li), nome = li.dataset.cat;
-    const peca = lista.find(p => (p.categorias || []).includes(nome) && p.imagens?.length);
+    // Algumas fotos da loja têm moldura ou texto: nesses quadros, escolhemos a peça da foto
+    const preferida = { 'T-shirts': 'T-shirt Recifense' }[nome];
+    const peca = (preferida && lista.find(p => p.nome === preferida && p.imagens?.length))
+      || lista.find(p => (p.categorias || []).includes(nome) && p.imagens?.length);
     if (!peca) return;
     const fig = $('.cat-img', li);
     const img = new Image();
