@@ -18,7 +18,7 @@ const CONFIG = {
     'campanha-principal': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/thi_0969-44e05c038a3168e08c17745575449914-1024-1024.jpg', // Canga feita de sal
     'colecao-duna': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/da7a9b1b-82fc-40e7-bcde-35e0f512beb8-f4606137e782885c0917901069965146-1024-1024.jpg', // Calça Brisa
     'colecao-duna-detalhe': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-15-01-19-1-08ae2903634464730517907049234290-1024-1024.jpg', // Bonés impermeáveis
-    'alma-praiana': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-13-05-49-338362e445541e8a9c17906982022431-1024-1024.jpg', // Canga Peixe
+    'alma-praiana': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-12-30-47-5e239fd4152a1f231f17906970764628-1024-1024.jpg', // Canga Pernambucana
     'vermelho': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/6228ed0c-7d16-4010-8403-907d1cf64f02-45b93668b1e6e418e317908841390650-1024-1024.jpg', // Short
     'vermelho-2': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-13-25-27-a5990e512162ab6d4517906992151838-1024-1024.jpg', // Short em brim
     'vermelho-3': 'https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-11-37-00-30756ba2e6f50bd15617906931181142-1024-1024.jpg', // T-shirt Recifense
