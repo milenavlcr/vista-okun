@@ -1,1 +1,1213 @@
-[]
+[
+ {
+  "id": 370674665,
+  "nome": "Biquíni bicolor",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/biquini-bicolor-6c0qo/",
+  "preco": 100.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/3ab65c5a-6760-48ce-adf6-f92eb62558aa-f01e7f633c28ce74bf17906944110679-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Terracota com azul M",
+    "estoque": 1,
+    "preco": 100.0
+   },
+   {
+    "cor": "Azul matinho com azul bebê M",
+    "estoque": 1,
+    "preco": 100.0
+   },
+   {
+    "cor": "Marrom G",
+    "estoque": 1,
+    "preco": 100.0
+   },
+   {
+    "cor": "Azul com amarelo e branco M",
+    "estoque": 1,
+    "preco": 100.0
+   },
+   {
+    "cor": "Preto com marrom M",
+    "estoque": 1,
+    "preco": 100.0
+   }
+  ],
+  "categorias": [
+   "Biquínis"
+  ]
+ },
+ {
+  "id": 370673083,
+  "nome": "Biquíni com aro",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/biquini-com-aro-1n3zt/",
+  "preco": 135.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/884a43e1-dd6e-4244-b37f-8e33932140e6-9d39bdcd96cab28cae17906941679576-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Off",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Laranja",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 135.0
+   }
+  ],
+  "categorias": [
+   "Biquínis"
+  ]
+ },
+ {
+  "id": 370907633,
+  "nome": "Biquíni meia taça",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/biquini-meia-taca-18bdl/",
+  "preco": 135.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/40d9f456-e059-454d-8f95-22f7d063e0a6-39f9cff4ad1c2870a517907745015280-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Off G",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Laranja G",
+    "estoque": 1,
+    "preco": 135.0
+   }
+  ],
+  "categorias": [
+   "Biquínis"
+  ]
+ },
+ {
+  "id": 370671082,
+  "nome": "Biquíni meia taça",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/biquini-meia-taca-1cvil/",
+  "preco": 135.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/c56cc18f-2a56-4ca0-8541-fd9f33a35b76-ee77b7701bbb363c7017906934680969-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Verde musgo",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Marrom",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Marrom",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Marrom",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Preto",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Preto",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 135.0
+   },
+   {
+    "cor": "Preto",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 135.0
+   }
+  ],
+  "categorias": [
+   "Biquínis"
+  ]
+ },
+ {
+  "id": 370672459,
+  "nome": "Biquíni miçangas",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/biquini-micangas-e6umt/",
+  "preco": 110.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/ef0ee9aa-8a88-426a-ac62-020717aa5d9e-121a7bc40a6e8d40e817906938667200-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/467d9a80-35ef-4362-a144-3d3725129753-c9a5ccd47a8807fa6c17906938714538-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Off",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Off",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Off",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Azul marinho",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Azul marinho",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Azul marinho",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Preto",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Preto",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 110.0
+   },
+   {
+    "cor": "Preto",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 110.0
+   }
+  ],
+  "categorias": [
+   "Biquínis"
+  ]
+ },
+ {
+  "id": 369115932,
+  "nome": "Kimono Brisa",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/kimono-brisa-1hpiv/",
+  "preco": 95.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/49f480a7-2cf5-4676-bad8-931b02ec6d50-3d5370465cceaeb23a17901069465653-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Verde Musgo",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 95.0
+   },
+   {
+    "cor": "Verde Musgo",
+    "tamanho": "G",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Amarelo Mostarda",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 95.0
+   },
+   {
+    "cor": "Amarelo Mostarda",
+    "tamanho": "G",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Telha",
+    "tamanho": "M",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Telha",
+    "tamanho": "G",
+    "estoque": 2,
+    "preco": 95.0
+   }
+  ],
+  "categorias": [
+   "Kimonos"
+  ]
+ },
+ {
+  "id": 370909446,
+  "nome": "Kimono estampado",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/kimono-estampado-1xlrc/",
+  "preco": 70.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/4129fa2f-3f3f-4ccb-b340-cd33c0af9cd1-c106db57e7b20e74bf17907749377265-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Estampa verde",
+    "tamanho": "M",
+    "estoque": 2,
+    "preco": 70.0
+   },
+   {
+    "cor": "Estampa verde",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 70.0
+   },
+   {
+    "cor": "Estampa listradas",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 70.0
+   },
+   {
+    "cor": "Estampa listradas",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 70.0
+   },
+   {
+    "cor": "Estampa solar",
+    "tamanho": "M",
+    "estoque": 0,
+    "preco": 70.0
+   },
+   {
+    "cor": "Estampa solar",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 70.0
+   }
+  ],
+  "categorias": [
+   "Kimonos"
+  ]
+ },
+ {
+  "id": 370688599,
+  "nome": "Canga Peixe",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/canga-peixe-1behh/",
+  "preco": 80.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-13-05-49-338362e445541e8a9c17906982022431-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "estoque": 1,
+    "preco": 80.0
+   }
+  ],
+  "categorias": [
+   "Cangas"
+  ]
+ },
+ {
+  "id": 370685609,
+  "nome": "Canga Pernambucana",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/canga-pernambucana-1ex85/",
+  "preco": 100.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-12-30-47-5e239fd4152a1f231f17906970764628-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "estoque": 10,
+    "preco": 100.0
+   }
+  ],
+  "categorias": [
+   "Cangas"
+  ]
+ },
+ {
+  "id": 334336307,
+  "nome": "Canga feita de sal",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/canga-feita-de-sal/",
+  "preco": 120.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/thi_0969-44e05c038a3168e08c17745575449914-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/thi_0968-3d73d4c4b60ca2225617745575455615-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/thi_0960-b5c73c9c0ee23af3bc17745575452011-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "estoque": 1,
+    "preco": 120.0
+   }
+  ],
+  "categorias": [
+   "Cangas"
+  ]
+ },
+ {
+  "id": 370687917,
+  "nome": "Canga listrada",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/canga-listrada-jol4t/",
+  "preco": 80.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-13-05-49-1-d9acdc2749c5c6b53f17906979964817-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-13-05-49-2-f0f73413bae43ce8b617906979964860-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Verde musgo",
+    "estoque": 1,
+    "preco": 80.0
+   },
+   {
+    "cor": "Marrom",
+    "estoque": 1,
+    "preco": 80.0
+   }
+  ],
+  "categorias": [
+   "Cangas"
+  ]
+ },
+ {
+  "id": 334220251,
+  "nome": "Camiseta Olindense com estampa frontal",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/camiseta-olindense-com-estampa-frontal/",
+  "preco": 75.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-03-26-at-11-45-43-8067c29ddfb491281417745367242010-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-03-26-at-11-45-43-1-267282607ef7bf827317745367241433-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-03-26-at-11-51-49-e3c8cd688a9e27820617745367242251-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "M",
+    "estoque": 3,
+    "preco": 75.0
+   },
+   {
+    "tamanho": "G",
+    "estoque": 5,
+    "preco": 75.0
+   }
+  ],
+  "categorias": [
+   "T-shirts"
+  ]
+ },
+ {
+  "id": 369956576,
+  "nome": "T-shirt Felinas",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/t-shirt-felinas-b8c2s/",
+  "preco": 75.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/6387b705-9e74-4565-a4cc-529741a16513-65b6fdf46f6175f68117903546532669-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "M",
+    "estoque": 3,
+    "preco": 75.0
+   },
+   {
+    "tamanho": "G",
+    "estoque": 3,
+    "preco": 75.0
+   }
+  ],
+  "categorias": [
+   "T-shirts"
+  ]
+ },
+ {
+  "id": 369971435,
+  "nome": "T-shirt O amor é brega",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/t-shirt-o-amor-e-brega-9vr1p/",
+  "preco": 75.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/49a70c3c-9579-4d44-97f9-a8a9912fe958-e52557c50f8a9c4f6717903551025165-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "M",
+    "estoque": 2,
+    "preco": 75.0
+   },
+   {
+    "tamanho": "G",
+    "estoque": 2,
+    "preco": 75.0
+   }
+  ],
+  "categorias": [
+   "T-shirts"
+  ]
+ },
+ {
+  "id": 370664308,
+  "nome": "T-shirt Recifense",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/t-shirt-recifense-mk7iq/",
+  "preco": 75.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-11-37-00-30756ba2e6f50bd15617906931181142-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "M",
+    "estoque": 2,
+    "preco": 75.0
+   },
+   {
+    "tamanho": "G",
+    "estoque": 2,
+    "preco": 75.0
+   }
+  ],
+  "categorias": [
+   "T-shirts"
+  ]
+ },
+ {
+  "id": 370721647,
+  "nome": "Bonés impermeáveis",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/bones-impermeaveis-4pl2j/",
+  "preco": 70.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-14-54-08-813f02e34deaee72bc17907044813611-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-15-01-19-94fab2394f94fc606e17907049233143-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-15-01-19-1-08ae2903634464730517907049234290-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-15-03-01-60298016b2a9cd28f817907050335054-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-15-03-01-1-025ee816f3e961034317907050332751-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "Consultar modelos disponíveis",
+    "estoque": 99,
+    "preco": 70.0
+   }
+  ],
+  "categorias": [
+   "Bonés"
+  ]
+ },
+ {
+  "id": 370728393,
+  "nome": "Bonés personalizados",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/bones-personalizados-2stqq/",
+  "preco": 75.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-03-26-at-12-57-39-7382bd938ff9f9eb5e17907052229228-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-04-08-at-15-36-23-1ec6d096dc905c15e817907052502439-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-15-04-46-c830b2060400eccf0317907053122433-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-15-07-47-6cb652a316e3f8797917907057481925-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "Consultar modelos disponíveis",
+    "estoque": 99,
+    "preco": 75.0
+   }
+  ],
+  "categorias": [
+   "Bonés"
+  ]
+ },
+ {
+  "id": 369446350,
+  "nome": "Blusa duas alças",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/blusa-duas-alcas-197tr/",
+  "preco": 60.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/cacae3a8-d193-4c03-89bc-e1f3bd9259bb-41e583d1008f16706517901959906006-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "P",
+    "cor": "Off",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Verde musgo",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Marrom",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Verde pistache",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Preto",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Off",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Verde musgo",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Marrom",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Verde pistache",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Preto",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Off",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Verde musgo",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Marrom",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Verde pistache",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Preto",
+    "estoque": 1,
+    "preco": 60.0
+   }
+  ],
+  "categorias": [
+   "Blusas"
+  ]
+ },
+ {
+  "id": 370977324,
+  "nome": "Blusa um ombro só",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/blusa-um-ombro-so-1txn4/",
+  "preco": 60.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/1349aed4-ea0c-4c3e-814c-c7093ca10bbc-94f1aa3e25e54c3d4b17907897012048-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Verde musgo",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Branco",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Branco",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Branco",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Marrom",
+    "tamanho": "P",
+    "estoque": 99,
+    "preco": 60.0
+   },
+   {
+    "cor": "Marrom",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Marrom",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Preto",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Preto",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "cor": "Preto",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 60.0
+   }
+  ],
+  "categorias": [
+   "Blusas"
+  ]
+ },
+ {
+  "id": 370928915,
+  "nome": "Top um ombro só",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/top-um-ombro-so-c75g4/",
+  "preco": 60.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-30-at-10-57-31-d6ea55138dd935e67e17907776455219-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "P",
+    "cor": "Verde pistache",
+    "estoque": 0,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Branco",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Verde musgo",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Marrom",
+    "estoque": 0,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Amarelo manteiga",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Amarelo claro",
+    "estoque": 0,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Verde limão",
+    "estoque": 0,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "P",
+    "cor": "Preto",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Verde pistache",
+    "estoque": 2,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Branco",
+    "estoque": 0,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Verde musgo",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Marrom",
+    "estoque": 3,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Amarelo manteiga",
+    "estoque": 0,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Amarelo claro",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Verde limão",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "M",
+    "cor": "Preto",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Verde pistache",
+    "estoque": 0,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Branco",
+    "estoque": 2,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Verde musgo",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Marrom",
+    "estoque": 0,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Amarelo manteiga",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Amarelo claro",
+    "estoque": 1,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Verde limão",
+    "estoque": 0,
+    "preco": 60.0
+   },
+   {
+    "tamanho": "G",
+    "cor": "Preto",
+    "estoque": 1,
+    "preco": 60.0
+   }
+  ],
+  "categorias": [
+   "Blusas"
+  ]
+ },
+ {
+  "id": 369127192,
+  "nome": "Calça Brisa",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/calca-brisa-8xwtj/",
+  "preco": 95.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/da7a9b1b-82fc-40e7-bcde-35e0f512beb8-f4606137e782885c0917901069965146-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Verde musgo",
+    "tamanho": "P",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "M",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "G",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "GG",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Amarelo mostarda",
+    "tamanho": "P",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Amarelo mostarda",
+    "tamanho": "M",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Amarelo mostarda",
+    "tamanho": "G",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Amarelo mostarda",
+    "tamanho": "GG",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Telha",
+    "tamanho": "P",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Telha",
+    "tamanho": "M",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Telha",
+    "tamanho": "G",
+    "estoque": 2,
+    "preco": 95.0
+   },
+   {
+    "cor": "Telha",
+    "tamanho": "GG",
+    "estoque": 2,
+    "preco": 95.0
+   }
+  ],
+  "categorias": [
+   "Calças"
+  ]
+ },
+ {
+  "id": 370914037,
+  "nome": "Calças estampadas",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/calcas-estampadas-1x44n/",
+  "preco": 70.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/22b6a76d-66e1-438c-978b-5319e44ad37a-80289a1e6f5e0de0c817907760459465-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Estampa verde M",
+    "estoque": 1,
+    "preco": 70.0
+   },
+   {
+    "cor": "Estampa listrada M",
+    "estoque": 1,
+    "preco": 70.0
+   }
+  ],
+  "categorias": [
+   "Calças"
+  ]
+ },
+ {
+  "id": 371305548,
+  "nome": "Short",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/short-y3i85/",
+  "preco": 50.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/6228ed0c-7d16-4010-8403-907d1cf64f02-45b93668b1e6e418e317908841390650-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "cor": "Laranja",
+    "tamanho": "M",
+    "estoque": 0,
+    "preco": 50.0
+   },
+   {
+    "cor": "Laranja",
+    "tamanho": "G",
+    "estoque": 0,
+    "preco": 50.0
+   },
+   {
+    "cor": "Laranja",
+    "tamanho": "GG",
+    "estoque": 0,
+    "preco": 50.0
+   },
+   {
+    "cor": "Laranja",
+    "tamanho": "P",
+    "estoque": 2,
+    "preco": 50.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "M",
+    "estoque": 2,
+    "preco": 50.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "GG",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Verde musgo",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Verde escuro",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Verde escuro",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Verde escuro",
+    "tamanho": "GG",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Verde escuro",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Bordo",
+    "tamanho": "M",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Bordo",
+    "tamanho": "G",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Bordo",
+    "tamanho": "GG",
+    "estoque": 1,
+    "preco": 50.0
+   },
+   {
+    "cor": "Bordo",
+    "tamanho": "P",
+    "estoque": 1,
+    "preco": 50.0
+   }
+  ],
+  "categorias": [
+   "Shorts"
+  ]
+ },
+ {
+  "id": 370692510,
+  "nome": "Short em brim",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/short-em-brim-12zx9/",
+  "preco": 125.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-13-25-27-a5990e512162ab6d4517906992151838-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/whatsapp-image-2026-09-29-at-13-25-27-1-603c72c2b6403fdfe017906992208057-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "estoque": 4,
+    "preco": 125.0
+   }
+  ],
+  "categorias": [
+   "Shorts"
+  ]
+ },
+ {
+  "id": 370663546,
+  "nome": "Short em brim listrado",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/short-em-brim-listrado-1n0gt/",
+  "preco": 100.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/019f4704-8979-47a0-b891-ecafdb4a206f-90f67c3c5b6f44ff2017906929957053-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "38",
+    "estoque": 1,
+    "preco": 100.0
+   },
+   {
+    "tamanho": "40",
+    "estoque": 1,
+    "preco": 100.0
+   },
+   {
+    "tamanho": "42",
+    "estoque": 1,
+    "preco": 100.0
+   },
+   {
+    "tamanho": "44",
+    "estoque": 1,
+    "preco": 100.0
+   }
+  ],
+  "categorias": [
+   "Shorts"
+  ]
+ },
+ {
+  "id": 370712976,
+  "nome": "Óculos de sol",
+  "url": "https://lojadoaokun.lojavirtualnuvem.com.br/produtos/oculos-de-sol-1j7na/",
+  "preco": 65.0,
+  "imagens": [
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/4017290b-ba49-4e2a-8ad3-34b966df77f3-d19c0e780ff957155a17907033956352-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/721ae037-a8d7-4c2a-b439-407bf67d49b3-cd121bd6d4d132dfc417907033999218-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/ae294bf2-870a-41c0-ad64-adf8c6a8c826-3826a512dbda7645a917907034057733-1024-1024.jpg",
+   "https://dcdn-us.mitiendanube.com/stores/007/465/710/products/5b216deb-830a-48fd-be98-b54e64a32b27-b76f1c53183af5872717907034104687-1024-1024.jpg"
+  ],
+  "variantes": [
+   {
+    "tamanho": "Consultar modelos disponíveis",
+    "estoque": 99,
+    "preco": 65.0
+   }
+  ],
+  "categorias": [
+   "Óculos"
+  ]
+ }
+]
