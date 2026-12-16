@@ -18,21 +18,33 @@ LOJA = "https://lojadoaokun.lojavirtualnuvem.com.br"
 SAIDA = Path(__file__).resolve().parent.parent / "data" / "produtos.json"
 AGENTE = "Mozilla/5.0 (compatible; okun-site-sync/1.0)"
 
-# Categorias da loja → nome mostrado no site (a ordem é a ordem dos filtros)
+# Categoria mostrada no site, pelo nome da peça. Muitas peças estão sem categoria na Nuvemshop,
+# então o nome decide. A ordem desta lista é a ordem dos filtros no site.
 CATEGORIAS = [
-    ("/t-shirt/biquinis", "Biquínis"),
-    ("/t-shirt/kimonos1", "Kimonos"),
-    ("/t-shirt/cangas", "Cangas"),
-    ("/t-shirt/t-shirt1", "T-shirts"),
-    ("/acessorios/bones", "Bonés"),
-    ("/t-shirt/blusas-em-poliamida-xc18p", "Blusas"),
-    ("/t-shirt/calcas", "Calças"),
-    ("/t-shirt/short-qbf9d", "Shorts"),
-    ("/acessorios/oculos-1py2y", "Óculos"),
-    ("/t-shirt/oculos-bsts0", "Óculos"),
+    ("Biquínis", r"biqu[ií]ni"),
+    ("Maiôs", r"mai[ôo]"),
+    ("Vestidos", r"vestido"),
+    ("Conjuntos", r"conjunto"),
+    ("Kimonos", r"kimono"),
+    ("Cangas", r"canga"),
+    ("Blusas", r"blusa|\btop\b|body|regata"),
+    ("Camisas", r"camisa\b|camisas\b"),
+    ("T-shirts", r"t-shirt|camiseta"),
+    ("Calças", r"cal[çc]a"),
+    ("Shorts", r"\bshort"),
+    ("Bolsas", r"bolsa"),
+    ("Bonés", r"bon[ée]"),
+    ("Óculos", r"[óo]culos"),
+    ("Lenços", r"len[çc]o"),
 ]
-# Páginas gerais, para não perder peças sem subcategoria
-GERAIS = ["/t-shirt", "/acessorios"]
+
+
+def categoria_pelo_nome(nome: str) -> str:
+    n = nome.lower()
+    for rotulo, padrao in CATEGORIAS:
+        if re.search(padrao, n):
+            return rotulo
+    return "Outros"
 
 
 def baixar(caminho: str) -> str:
@@ -47,18 +59,6 @@ def baixar(caminho: str) -> str:
                 raise
             time.sleep(2)
     return ""
-
-
-def links_de_produto(caminho: str) -> set:
-    """Lista os produtos de uma categoria, seguindo as páginas (?page=2, 3…)."""
-    achados = set()
-    for pagina in range(1, 11):
-        html = baixar(f"{caminho}/?page={pagina}" if pagina > 1 else f"{caminho}/")
-        novos = set(re.findall(r'/produtos/([a-z0-9\-]+)/?', html)) - achados
-        if not novos:
-            break
-        achados |= novos
-    return achados
 
 
 def dados_da_pagina(html: str) -> dict:
@@ -140,35 +140,31 @@ def produto(handle: str):
     return None
 
 
-def main():
-    categoria_de = {}
-    for caminho, nome in CATEGORIAS:
-        for h in links_de_produto(caminho):
-            categoria_de.setdefault(h, [])
-            if nome not in categoria_de[h]:
-                categoria_de[h].append(nome)
-    todos = set(categoria_de)
-    for caminho in GERAIS:
-        todos |= links_de_produto(caminho)
+def todos_os_produtos() -> list:
+    """O mapa do site (sitemap.xml) lista todas as peças publicadas, inclusive as sem categoria."""
+    mapa = baixar("/sitemap.xml")
+    return sorted(set(re.findall(r"/produtos/([a-z0-9\-]+)/", mapa)))
 
+
+def main():
     produtos = []
-    for h in sorted(todos):
+    for h in todos_os_produtos():
         try:
             p = produto(h)
-        except Exception as erro:  # link que não é produto (ou produto removido): segue
+        except Exception as erro:  # produto removido ou fora do ar: segue
             print(f"pulando {h}: {erro}", file=sys.stderr)
             continue
         if p and p["nome"]:
-            p["categorias"] = categoria_de.get(h, [])
+            p["categorias"] = [categoria_pelo_nome(p["nome"])]
             produtos.append(p)
         time.sleep(0.4)  # gentil com a loja
 
-    if not produtos:
-        print("Nenhum produto lido; mantendo o catálogo anterior.", file=sys.stderr)
+    if len(produtos) < 5:
+        print("Poucos produtos lidos; mantendo o catálogo anterior.", file=sys.stderr)
         return 1
 
-    ordem = {nome: i for i, (_, nome) in enumerate(CATEGORIAS)}
-    produtos.sort(key=lambda p: (min([ordem.get(c, 99) for c in p["categorias"]] or [99]), p["nome"]))
+    ordem = {rotulo: i for i, (rotulo, _) in enumerate(CATEGORIAS)}
+    produtos.sort(key=lambda p: (ordem.get(p["categorias"][0], 99), p["nome"]))
     SAIDA.write_text(json.dumps(produtos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(produtos)} produtos salvos em {SAIDA}")
     return 0

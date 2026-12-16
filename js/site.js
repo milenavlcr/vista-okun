@@ -102,7 +102,8 @@ const TONS = {
   'terracota': '#b5532f', 'telha': '#b4502f', 'bordo': '#6d1f2b', 'azul': '#2a5f96', 'azul marinho': '#1f2c4c',
   'azul bebê': '#bcd6ea', 'azul matinho': '#2f6f73', 'verde': '#3f7a45', 'verde musgo': '#5b6a37', 'verde escuro': '#2b3e2a',
   'verde pistache': '#b9cc8c', 'verde limão': '#c6dc4c', 'amarelo': '#f2b830', 'amarelo mostarda': '#d0a02a',
-  'amarelo manteiga': '#f1dc93', 'amarelo claro': '#f4e7a3'
+  'amarelo manteiga': '#f1dc93', 'amarelo claro': '#f4e7a3',
+  'branca': '#fbfaf6', 'bege': '#d9c4a3', 'verm': '#c8362b', 'bordô': '#6d1f2b', 'caramelo': '#b0703a', 'vermelho': '#c8362b', 'vermelha': '#c8362b'
 };
 const tomDe = nome => {
   const n = nome.toLowerCase().trim();
@@ -158,7 +159,7 @@ function renderVitrine(lista) {
         <div class="opts sw" role="group" aria-label="Cor">${cores.map(c => `<button class="opt swatch" type="button" data-cor="${esc(c)}" aria-pressed="false" title="${esc(c)}" aria-label="${esc(c)}" style="--tom:${bolinha(c)}"></button>`).join('')}</div>
       </div>` : ''}
       ${tamanhos.length ? `<div class="pick">
-        <p class="pick-label">Tamanho</p>
+        <p class="pick-label">${tamanhos.every(t => /^(PP|P|M|G|GG|XG|\d{2})$/.test(t)) ? 'Tamanho' : 'Modelo'}</p>
         <div class="opts sz" role="group" aria-label="Tamanho">${tamanhos.map(t => `<button class="opt size" type="button" data-tam="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>
       </div>` : ''}
       <p class="card-msg" aria-live="polite"></p>
